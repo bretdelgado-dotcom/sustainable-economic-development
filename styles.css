@@ -1,0 +1,236 @@
+/* 1. Font Import (Add this at the top of styles.css) */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+/* --- Global Styles & Variables --- */
+:root {
+    /* Color Palette: Green and Yellow/Amber Theme */
+    --color-primary-green: #2e7d32; /* Deep Green (for headings/main text) */
+    --color-dark-green: #1b5e20;    /* Darker Green (for headers/accents) */
+    --color-accent-yellow: #ffb300; /* Vibrant Yellow/Amber (for highlights) */
+    --color-off-white: #f7f7f7;     /* Light background */
+    --color-dark-text: #333;        /* Standard text color */
+    --color-light-text: #fff;       /* Text color on dark backgrounds */
+    --padding-base: 1.5rem;
+    --max-width: 1200px;
+}
+
+/* 2. Base & Sticky Footer Logic */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif; /* Set Roboto as the main font */
+    line-height: 1.6;
+    color: var(--color-dark-text);
+    
+    /* Sticky Footer Logic: */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensure body takes at least full viewport height */
+    margin: 0;
+}
+
+main {
+    flex-grow: 1; /* Allows the main content to push the footer down */
+}
+
+h1, h2, h3 {
+    color: var(--color-primary-green);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 var(--padding-base);
+}
+
+/* --- 3. Header and Navigation --- */
+header {
+    background-color: var(--color-dark-green);
+    color: var(--color-light-text);
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative; /* Needed for positioning the mobile toggle */
+}
+
+header h1 {
+    margin: 0;
+    color: var(--color-light-text);
+    font-size: 1.5rem;
+    z-index: 1001; /* Keep logo above nav on mobile */
+}
+
+/* Desktop Nav */
+.nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.nav a {
+    color: var(--color-light-text);
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    transition: background-color 0.3s;
+}
+
+.nav a:hover {
+    background-color: var(--color-primary-green);
+    border-radius: 4px;
+}
+
+/* --- 4. Content Sections --- */
+.content-section {
+    padding: 4rem 0;
+}
+
+.hero {
+    background-color: var(--color-off-white);
+    text-align: center;
+    padding: 6rem 0;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.content-box {
+    background-color: #fff;
+    padding: 1.5rem;
+    margin: 2rem 0;
+    border-left: 5px solid var(--color-accent-yellow);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.content-box ul {
+    padding-left: 20px;
+}
+
+.content-box li {
+    margin-bottom: 0.5em;
+}
+
+.callout {
+    font-style: italic;
+    font-weight: 300;
+    padding: 10px;
+    background-color: var(--color-off-white);
+    border-left: 3px solid var(--color-primary-green);
+}
+
+/* Chart Caption Styling */
+.chart-caption {
+    text-align: center;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    color: #666;
+}
+
+/* --- 5. Footer --- */
+footer {
+    background-color: var(--color-dark-green);
+    color: var(--color-light-text);
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 0.9rem;
+}
+
+/* --- 6. Responsive Navigation Styles (Hamburger Menu) --- */
+
+/* Hide the hamburger button by default on large screens */
+.nav-toggle {
+    display: none;
+    cursor: pointer;
+    border: 0;
+    padding: 0.5em;
+    background: transparent;
+    z-index: 1000;
+}
+
+/* Style the hamburger icon itself */
+.hamburger {
+    display: block;
+    position: relative;
+    width: 25px;
+    height: 3px;
+    background: var(--color-light-text); 
+    border-radius: 1px;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Create the top and bottom bars */
+.hamburger::before,
+.hamburger::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background: var(--color-light-text);
+    border-radius: 1px;
+    left: 0;
+    transition: transform 0.3s ease-in-out;
+}
+
+.hamburger::before {
+    top: -8px;
+}
+.hamburger::after {
+    bottom: -8px;
+}
+
+/* --- Media Query for Mobile View (<= 768px) --- */
+@media (max-width: 768px) {
+
+    .nav-toggle {
+        display: block; /* Show the button */
+        position: absolute;
+        right: 1.5em;
+        top: 1.2em;
+    }
+
+    .nav {
+        /* Mobile menu is hidden by default */
+        position: fixed; /* Use fixed so it covers the whole screen */
+        background: var(--color-primary-green);
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 100vh;
+        transform: translateX(100%); /* Slide off-screen to the right */
+        transition: transform 0.3s ease-in-out;
+        z-index: 999;
+        display: block;
+        padding-top: 6rem; /* Space for the logo/title */
+    }
+
+    /* State when the menu is active (toggled by JavaScript) */
+    .nav-open {
+        transform: translateX(0); /* Slide into view */
+    }
+
+    .nav ul {
+        flex-direction: column; /* Stack the links vertically */
+        align-items: center;
+    }
+
+    .nav li {
+        margin: 1.5em 0;
+        text-align: center;
+    }
+
+    .nav a {
+        font-size: 1.8rem;
+        color: var(--color-light-text);
+    }
+}

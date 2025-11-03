@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Economic Futures Project</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Economic Futures Project</h1>
+            <button class="nav-toggle" aria-label="toggle navigation" id="navToggle">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav" id="mainNav">
+                <ul>
+                    <li><a href="#challenge">The Challenge</a></li>
+                    <li><a href="#solution">The Solution</a></li>
+                    <li><a href="#take-action">Take Action</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="introduction" class="content-section hero">
+            <div class="container">
+                <h2>Re-imagining a Distributive and Regenerative Economy</h2>
+                <p>This project explores new corporate governance models designed to reverse global economic concentration, promote local wealth, and ensure environmental sustainability.</p>
+            </div>
+        </section>
+
+        <section id="challenge" class="content-section">
+            <div class="container">
+                <h2>1. The Challenge: Concentrated Power</h2>
+                <div class="content-box">
+                    <p>The rise of Trans-National Corporations (TNCs) has led to unprecedented market and wealth concentration. This structure naturally funnels profits toward a narrow group of shareholders, exacerbating inequality and prioritizing extraction over long-term community or ecological health.</p>
+                    <ul>
+                        <li>**Economic Concentration:** Few entities control vital market sectors, dampening competition and innovation.</li>
+                        <li>**Environmental Degradation:** The pursuit of infinite short-term growth ignores planetary boundaries (the degenerative path).</li>
+                        <li>**Political Capture:** Concentrated economic power translates to undue political influence, blocking systemic change.</li>
+                    </ul>
+                    
+                    <div class="chart-container" style="width: 80%; margin: 2em auto;">
+                        <canvas id="concentrationChart"></canvas>
+                        <p class="chart-caption">Fig 1: Illustrative trend of rising TNC concentration over time.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="solution" class="content-section">
+            <div class="container">
+                <h2>2. The Solution: Distributive & Regenerative Design</h2>
+                <div class="content-box">
+                    <p>The New Corporate Governance model proposes shifting from an extractive, "shareholder-first" approach to a **distributive and regenerative** one.</p>
+                    <h3>The Principles:</h3>
+                    <ul>
+                        <li>**Distributed Ownership:** Move toward models like **worker cooperatives** and broad-based employee ownership to distribute profits and decision-making power.</li>
+                        <li>**Regenerative by Design:** Embed environmental metrics and planetary boundaries directly into the corporate charter, ensuring the business gives back more than it takes.</li>
+                        <li>**Local Resilience:** Empowering Small and Medium Enterprises (SMEs) and localized supply chains to build regional economic strength.</li>
+                    </ul>
+
+                    <div class="chart-container" style="width: 80%; margin: 2em auto;">
+                        <canvas id="ownershipChart"></canvas>
+                        <p class="chart-caption">Fig 2: Comparing profit distribution models.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="take-action" class="content-section">
+            <div class="container">
+                <h2>4. Take Action: Local Strategies for a New Economy</h2>
+                <div class="content-box">
+                    <p class="callout">Systemic change starts locally. Here are San Diego-based organizations whose missions embody the principles of distributive and regenerative design, offering direct ways to get involved.</p>
+                    
+                    <h3>🌿 Focus Area 1: Sustainable Consumption & Circular Economy</h3>
+                    <p>Combatting degenerative consumption by reducing waste and supporting local resource loops.</p>
+                    <ul>
+                        <li>**Organization:** **Zero Waste San Diego (ZWSD)**
+                        <li>**Ways to Get Involved:**
+                            <ul>
+                                <li>**Sustainable Consumption:** Learn about their **'Refuse, Repair, Redesign'** principles to dramatically reduce your environmental footprint.</li>
+                                <li>**Volunteering:** Help organize local educational events, **Fixit Clinics**, or community composting initiatives.</li>
+                                <li>**Policy Advocacy:** Support their efforts to lobby for regulation that holds producers responsible for a product's end-of-life (Extended Producer Responsibility).</li>
+                                <li>**Donating:** Fund their educational campaigns to empower students and businesses toward zero-waste practices.</li>
+                            </ul>
+                    </ul>
+                </div>
+                
+                <div class="content-box">
+                    <h3>⚖️ Focus Area 2: Policy Advocacy & Economic Justice</h3>
+                    <p>Mobilizing for policy solutions, worker rights, and structural reforms to address inequality.</p>
+                    <ul>
+                        <li>**Organization:** **Center on Policy Initiatives (CPI)**
+                        <li>**Ways to Get Involved:**
+                            <ul>
+                                <li>**Policy Advocacy:** Engage in their work on **Budget Advocacy** and **Worker Rights**, which includes fighting for higher living wages and local progressive policy.</li>
+                                <li>**Developing Leaders:** Support the **Students for Economic Justice (SEJ)** program, which trains the next generation of young leaders in social change and organizing.</li>
+                                <li>**Donating:** Support their research and alliances that advance social and economic justice for working families in San Diego County.</li>
+                            </ul>
+                    </ul>
+                </div>
+
+                <div class="content-box">
+                    <h3>🤝 Focus Area 3: Local SME Empowerment & Worker Ownership</h3>
+                    <p>Building a more distributive economic structure by increasing broad-based ownership (the core of the New Corporate Governance model).</p>
+                    <ul>
+                        <li>**Organization:** **Project Equity (San Diego Initiative)**
+                        <li>**Ways to Get Involved:**
+                            <ul>
+                                <li>**Advocacy/Education:** Help raise awareness about the benefits of **employee ownership (worker cooperatives)** as a transition strategy for small businesses and retiring owners.</li>
+                                <li>**Local Business Engagement:** If you own or advise a small business, connect with them to explore transitioning a company into an employee-owned firm, preserving local jobs and wealth.</li>
+                                <li>**Sustainable Consumption:** Deliberately support **local, employee-owned businesses** in the San Diego region to put the policy model into practice with your purchasing power.</li>
+                            </ul>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Economic Futures Project. Based on the work of Duncan Green, Kate Raworth, and Thomas Piketty.</p>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('navToggle');
+        const mainNav = document.getElementById('mainNav');
+
+        navToggle.addEventListener('click', () => {
+            // Toggles the 'nav-open' class on the nav element
+            mainNav.classList.toggle('nav-open');
+        });
+
+        // Close the menu when a link is clicked (optional but good UX)
+        document.querySelectorAll('.nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                mainNav.classList.remove('nav-open');
+            });
+        });
+    </script>
+    
+    <script>
+        // Set up CSS variables for chart colors
+        const style = getComputedStyle(document.body);
+        const primaryGreen = style.getPropertyValue('--color-primary-green').trim();
+        const vibrantYellow = style.getPropertyValue('--color-accent-yellow').trim();
+        
+        // Data for Challenge Chart (Illustrative Concentration)
+        const concentrationData = {
+            labels: ['1990', '2000', '2010', '2020'],
+            datasets: [{
+                label: 'TNC Market Share (Illustrative)',
+                data: [35, 45, 60, 75],
+                borderColor: primaryGreen,
+                backgroundColor: 'rgba(46, 125, 50, 0.5)', // Semi-transparent green
+                tension: 0.4,
+                fill: true
+            }]
+        };
+
+        new Chart(document.getElementById('concentrationChart'), {
+            type: 'line',
+            data: concentrationData,
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: { display: false },
+                    title: { display: true, text: 'The Problem: Rising Corporate Concentration' }
+                },
+                scales: {
+                    y: { beginAtZero: true, max: 100, title: { display: true, text: 'Market Share (%)' } }
+                }
+            }
+        });
+
+        // Data for Solution Chart (Illustrative Ownership Distribution)
+        new Chart(document.getElementById('ownershipChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Owners/Shareholders (Traditional)', 'Workers (Co-op/Distributive Model)'],
+                datasets: [{
+                    label: 'Profit Distribution Comparison',
+                    data: [80, 20], // Illustrative traditional split
+                    backgroundColor: [vibrantYellow, primaryGreen],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: { position: 'top' },
+                    title: { display: true, text: 'The Solution: Broadened Economic Ownership' }
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>
